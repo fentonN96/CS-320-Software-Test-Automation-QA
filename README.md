@@ -2,7 +2,7 @@
 
 #How can I ensure that my code, program, or software is functional and secure?
 -Functional Testing: Unit Testing, Integration Testing, User Acceptance Testing (UAT).
-=Security Practices: Always validate user inputs to prevent SQL injection attacks.
+-Security Practices: Always validate user inputs to prevent SQL injection attacks.
                      Implement strong authentication mechanisms and users have appropriate access levels.
                      Conduct code reviews and security audits.
                      Keep Dependencies Updated (libraries, framework, etc.).
